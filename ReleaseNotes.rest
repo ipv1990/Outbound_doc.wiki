@@ -112,8 +112,7 @@ Outbound. Общение со службой поддержки начинает
 
 - CTI Outbound. Руководство инженера;
 
-- CTIOutbound.Инструкция по установке и использованию фасадной базы
-данных.
+- CTIOutbound. Инструкция по установке и использованию фасадной базы данных;
 
 - CTI Outbound. Руководство по настройке зеркалирования;
 
@@ -127,49 +126,37 @@ Outbound. Общение со службой поддержки начинает
 
 В состав продукта CTI Outbound 6.0 входят:
 
-#. Инсталлятор серверных компонент продукта CTI Outbound (CTI Outbound 6
-Server--6.0.exe), включающий в себя:
+#. Инсталлятор серверных компонент продукта CTI Outbound (CTI Outbound 6 Server--6.0.exe), включающий в себя:
 
-#. Пакет документации (См. раздел "Техническая поддержка и документация");
+   #. Пакет документации (См. раздел "Техническая поддержка и документация");
 
-#. Службу CTI Outbound Dialer;
+   #. Службу CTI Outbound Dialer;
 
-#. Службу CTI Outbound Sip Caller;
+   #. Службу CTI Outbound Sip Caller;
 
-#. Службу CTI Outbound Voice Analyzer;
+   #. Службу CTI Outbound Voice Analyzer;
 
-#. CTI Configurator (служебная компонента, устанавливается автоматически
-при установке службы CTI Outbound Dialer);
+   #. CTI Unified Configurator (служебная компонента, устанавливается автоматически при установке службы CTI Outbound Dialer);
 
-#. Примеры скриптов для Cisco IVR;
+   #. Примеры скриптов для Cisco IVR;
 
-#. Утилиту проверки совершения SIP-звонка на уровне CTI Outbound Sip
-Caller - SipCallPing.exe (устанавливается вместе с CTI Outbound SIP
-Caller).
+   #. Утилиту проверки совершения SIP-звонка на уровне CTI Outbound SipCaller - SipCallPing.exe (устанавливается вместе с CTI Outbound SIP Caller);
 
-#. DialerApi.wsdl для интеграции внешних систем с системой исходящего
-обзвона CTI Outbound;
+   #. DialerApi.wsdl для интеграции внешних систем с системой исходящего обзвона CTI Outbound;
 
-#. Инсталлятор компонент интеграции с Cisco CVP для установки и настройки
-компонент интеграции с Cisco CVP;
+#. Инсталлятор компонент интеграции с Cisco CVP для установки и настройки компонент интеграции с Cisco CVP;
 
 #. Папка DatabaseOutboud со скриптами для установки БД CTI Outbound;
 
-#. Папка DatabaseStatistics со скриптами для установки БД CTI Outbound
-Statistics;
+#. Папка DatabaseStatistics со скриптами для установки БД CTI Outbound Statistics;
 
-#. Инсталлятор клиентской части CTI Outbound (CTI Outbound 6
-Administrator--6.0) устанавливающий:
+#. Инсталлятор клиентской части CTI Outbound (CTI Outbound 6 Administrator--6.0);
 
-#. Инсталлятор для web приложения для управления исходящим обзвоном
-(OutboundManagementUI-x32--6.0 или OutboundManagementUI-x64--6.0.exe);
+#. Инсталлятор для web приложения для управления исходящим обзвоном (OutboundManagementUI-x32--6.0 или OutboundManagementUI-x64--6.0.exe);
 
-#. Инсталлятор для web сервиса для управления исходящим обзвоном
-(OutboundManagementApi-6.0);
+#. Инсталлятор для web сервиса для управления исходящим обзвоном (OutboundManagementApi-6.0);
 
-#. Инсталлятор для web приложения "CTI Outbound Панель управления
-вызовами" (OutboundCallHandler-x32--6.0.exe или
-OutboundCallHandler-x64--6.0.exe).
+#. Инсталлятор для web приложения "CTI Outbound Панель управления вызовами" (OutboundCallHandler-x32--6.0.exe или OutboundCallHandler-x64--6.0.exe).
 
 
 Требования к программному и аппаратному обеспечению
