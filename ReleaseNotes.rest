@@ -183,17 +183,17 @@ Outbound. Общение со службой поддержки начинает
 
 #. По каждой кампании:
 
-  - Режим работы (Preview, Predictive, Progressive2, ProgressiveIVR, Progressive, Personalized Progressive);
+  #. Режим работы (Preview, Predictive, Progressive2, ProgressiveIVR, Progressive, Personalized Progressive);
 
-  - Ожидаемое число портов IVR, доступных для кампаний в Progressive2 и ProgressiveIVR режимах;
+  #. Ожидаемое число портов IVR, доступных для кампаний в Progressive2 и ProgressiveIVR режимах;
 
-  - Максимальное число сценариев для кампаний в Progressive режиме;
+  #. Максимальное число сценариев для кампаний в Progressive режиме;
 
-  - Ожидаемое число одновременно работающих агентов для кампаний в Predictive и Preview режимах;
+  #. Ожидаемое число одновременно работающих агентов для кампаний в Predictive и Preview режимах;
 
-  - Ожидаемая средняя продолжительность разговора;
+  #. Ожидаемая средняя продолжительность разговора;
 
-  - Ожидаемый процент успешных попыток дозвона до клиентов (для режима Predictive необходимо учитывать звонки, отброшенные на этапе определения факсов и автоответчиков, как неуспешные).
+  #. Ожидаемый процент успешных попыток дозвона до клиентов (для режима Predictive необходимо учитывать звонки, отброшенные на этапе определения факсов и автоответчиков, как неуспешные).
 
 
 .. raw:: html
@@ -1154,10 +1154,10 @@ Outbound (или OutboundStatistics)  cannot be enabled because there is
 already an enabled Service Broker with the same ID." , то требуется
 выполнить скрипт:
 ``
-USE [master]
-GO
-ALTER DATABASE [%DatabaseName%] SET NEW\_BROKER
-GO
+|USE [master]
+|GO
+|ALTER DATABASE [%DatabaseName%] SET NEW\_BROKER
+|GO
 ``
 
 .. |warning| image:: warning.gif
