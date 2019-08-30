@@ -66,10 +66,11 @@ CTI Outbound 6.0
 
 - Взаимоотношения между двумя фрагментами текста, при котором можно
 осуществлять быстрый переход от одного фрагмента к другому, помечен
-стилем гиперссылки_;
+стилем гиперссылки__;
 
-- Элементы кода, переменные, программные составляющие выделены таким
-шрифтом.
+- Элементы кода, переменные, программные составляющие выделены::
+
+    таким шрифтом.
 
 
 Техническая поддержка и документация
@@ -799,7 +800,7 @@ Parent/Child
 |                                      | 'Outbound6\_323.dbo.tContact'" при   |
 |                                      | попытке импорта контакта через       |
 |                                      | Management API.                      |
-|                                      | <#:ref:`osobennostiobnovlenja60`>    |
+|                                      | <:ref:`osobennostiobnovlenja60`>     |
 |                                      | `__                                  |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-359                         | Could not find stored procedure      |
@@ -1145,7 +1146,7 @@ already an enabled Service Broker with the same ID.", то требуется
 
     USE [master]
     GO
-    ALTER DATABASE [%DatabaseName%] SET NEW\_BROKER
+    ALTER DATABASE [%DatabaseName%] SET NEW_BROKER
     GO
 
 
