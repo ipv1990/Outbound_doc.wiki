@@ -1142,12 +1142,13 @@ CTI Outbound хранит настройки в реестре в ветке "CT
 Outbound (или OutboundStatistics)  cannot be enabled because there is
 already an enabled Service Broker with the same ID." , то требуется
 выполнить скрипт:
-``
-|USE [master]
-|GO
-|ALTER DATABASE [%DatabaseName%] SET NEW\_BROKER
-|GO
-``
+
+::
+   USE [master]
+   GO
+   ALTER DATABASE [%DatabaseName%] SET NEW\_BROKER
+   GO
+
 
 .. |warning| image:: warning.gif
 .. |information| image:: information.gif
