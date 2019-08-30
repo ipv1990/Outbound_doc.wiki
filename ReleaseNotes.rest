@@ -8,7 +8,7 @@ CTI Outbound 6.0
 :Author: Замечания к версии
 :Date:   2019-08-27
 
-.. contents::
+.. contents:: Содержание
    :depth: 3
 
 
