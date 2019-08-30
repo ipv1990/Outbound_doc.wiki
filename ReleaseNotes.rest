@@ -800,7 +800,7 @@ Parent/Child
 |                                      | 'Outbound6\_323.dbo.tContact'" при   |
 |                                      | попытке импорта контакта через       |
 |                                      | Management API.                      |
-|                                      | <:ref:osobennostiobnovlenja60>`__    |
+|                                      | <:ref:'osobennostiobnovlenja60'>`__  |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-359                         | Could not find stored procedure      |
 |                                      | 'sSettingGet' при чистом             |
@@ -1035,7 +1035,7 @@ SkGId таблицы tSubKey перенесутся данные из столб
 |                                      | Service Broker with the same ID."    |
 |                                      | при обновлении БД Outbound и\\или    |
 |                                      | OutboundStatistics                   |
-|                                      | <:ref:osobennostiobnovlenja60>`__    |
+|                                      | <:ref:'osobennostiobnovlenja60'>`__  |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-368                         | `"Cannot create a new Service Broker |
 |                                      | in  a mirrored database" при         |
@@ -1043,7 +1043,7 @@ SkGId таблицы tSubKey перенесутся данные из столб
 |                                      | OutboundStatistics с настроенным     |
 |                                      | зеркалированием или в конфигурации   |
 |                                      | Always-On                            |
-|                                      | <:ref:osobennostiobnovlenja60>`      |
+|                                      | <:ref:'osobennostiobnovlenja60'>`__  |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-183                         |  Нельзя установить\\обновить базы    |
 |                                      | данных Outbound и OutboundStatistics |
