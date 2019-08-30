@@ -800,8 +800,7 @@ Parent/Child
 |                                      | 'Outbound6\_323.dbo.tContact'" при   |
 |                                      | попытке импорта контакта через       |
 |                                      | Management API.                      |
-|                                      | <:ref:`osobennostiobnovlenja60`>     |
-|                                      | `__                                  |
+|                                      | <`osobennostiobnovlenja60`>`__       |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-359                         | Could not find stored procedure      |
 |                                      | 'sSettingGet' при чистом             |
