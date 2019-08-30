@@ -800,7 +800,7 @@ Parent/Child
 |                                      | 'Outbound6\_323.dbo.tContact'" при   |
 |                                      | попытке импорта контакта через       |
 |                                      | Management API.                      |
-|                                      | <#osobennostiobnovlenja60>`__        |
+|                                      | <:ref:osobennostiobnovlenja60>`__    |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-359                         | Could not find stored procedure      |
 |                                      | 'sSettingGet' при чистом             |
@@ -1034,16 +1034,16 @@ SkGId таблицы tSubKey перенесутся данные из столб
 |                                      | because there is already an enabled  |
 |                                      | Service Broker with the same ID."    |
 |                                      | при обновлении БД Outbound и\\или    |
-|                                      | OutboundStatistics <#osobennostiobno |
-|                                      | vlenja60>`__                         |
+|                                      | OutboundStatistics                   |
+|                                      | <:ref:osobennostiobnovlenja60>`__    |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-368                         | `"Cannot create a new Service Broker |
 |                                      | in  a mirrored database" при         |
 |                                      | обновлении БД Outbound и\\или        |
 |                                      | OutboundStatistics с настроенным     |
 |                                      | зеркалированием или в конфигурации   |
-|                                      | Always-On <#osobennostiobnovlenja60. |
-|                                      | html>`__                             |
+|                                      | Always-On                            |
+|                                      | <:ref:osobennostiobnovlenja60>`      |
 +--------------------------------------+--------------------------------------+
 | OUTBOUND-183                         |  Нельзя установить\\обновить базы    |
 |                                      | данных Outbound и OutboundStatistics |
@@ -1121,7 +1121,7 @@ CTI Outbound хранит настройки в реестре в ветке "CT
 
 #. SkGid3.
 
-.. _#osobennostiobnovlenja60:
+.. _osobennostiobnovlenja60:
 ОСОБЕННОСТИ ОБНОВЛЕНИЯ БД OUTBOUND И\\ИЛИ OUTBOUNDSTATISTICS С НАСТРОЕННЫМ ЗЕРКАЛИРОВАНИЕМ ИЛИ В КОНФИГУРАЦИИ ALWAYS-ON
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
